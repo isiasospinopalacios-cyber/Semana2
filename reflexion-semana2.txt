@@ -1,0 +1,1 @@
+Saber usar la terminal es fundamental para los desarrolladores porque maximiza la velocidad de trabajo y permite interactuar directamente con el sistema operativo y el hardware.
